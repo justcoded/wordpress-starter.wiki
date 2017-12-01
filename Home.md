@@ -29,7 +29,8 @@ Environment specific configuration files and environment variables with Dotenv.
 * Deny access to non-web files with server directives (with `.htaccess` files).
 * Deny PHP scripts execution inside `wp-content/uploads` folder.
 * Deny browsing the directory files list.
-* Production & Staging environments have a restriction to update files from admin panel (only Media is allowed). 
+* Production & Staging environments have a restriction to update files from admin panel (only Media is allowed).
+* Command-line scripts for generating wp-admin HTTP Authorization files.  
 
 \* *Note: Works for LAMP stacks with mod_rewrite enabled (most popular server configuration).* 
 
