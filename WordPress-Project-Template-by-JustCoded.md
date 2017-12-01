@@ -1,11 +1,3 @@
-<p align="center">
-    <a href="https://wordpress.org" target="_blank">
-        <img src="https://s.w.org/about/images/logos/wordpress-logo-notext-rgb.png" height="100px">
-    </a>
-    <h1 align="center">WordPress Project Template by JustCoded</h1>
-    <br>
-</p>
-
 WordPress Project Template is a skeleton [WordPress](https://wordpress.org/) site best for
 rapidly creating projects with modern development tools, easier configuration, and an improved folder structure.
 
