@@ -24,6 +24,12 @@ and it helps maintain a better Git repository.
 
 Environment specific configuration files and environment variables with Dotenv.
 
+## Important plugins out of the box
+
+The package has some pre-defined plugins already installed (they will be downloaded 
+through installation automatically). We included most popular plugins for SEO, better editing experience,
+SMTP support, etc.
+
 ## Enhanced security
 
 * Deny access to non-web files with server directives (with `.htaccess` files).
